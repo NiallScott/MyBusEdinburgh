@@ -30,7 +30,6 @@ import androidx.activity.ComponentActivity
 import androidx.compose.foundation.lazy.LazyItemScope
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.Modifier
-import androidx.compose.ui.test.ExperimentalTestApi
 import androidx.compose.ui.test.assertContentDescriptionEquals
 import androidx.compose.ui.test.assertIsDisplayed
 import androidx.compose.ui.test.assertIsNotDisplayed
@@ -459,7 +458,6 @@ class ServiceUpdatesScreenKtTest {
             .assertIsDisplayed()
     }
 
-    @OptIn(ExperimentalTestApi::class)
     @Test
     fun callsOnErrorSnackbarShownWhenSnackbarIsDismissed() = runTest {
         var errorSnackbarShownCount = 0

@@ -43,11 +43,17 @@ internal fun CommonExtension.configureDefaults(
     compileSdk {
         version = release(
             versionCatalog
-                .findVersion("android.sdk.compile")
+                .findVersion("android.sdk.compile.major")
                 .get()
                 .displayName
                 .toInt()
-        )
+        ) {
+            minorApiLevel = versionCatalog
+                .findVersion("android.sdk.compile.minor")
+                .get()
+                .displayName
+                .toInt()
+        }
     }
 
     buildToolsVersion = versionCatalog.findVersion("android.build.tools").get().displayName

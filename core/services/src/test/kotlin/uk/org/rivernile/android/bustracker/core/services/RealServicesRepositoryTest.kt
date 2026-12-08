@@ -625,8 +625,8 @@ class RealServicesRepositoryTest {
         )
 
         repository.getServiceNamesWithColourFlow("123456".toNaptanStopIdentifier()).test {
-            setOf(
-                listOf(
+            assertEquals(
+                setOf(
                     ServiceWithColour(
                         serviceDescriptor = FakeServiceDescriptor(
                             serviceName = "1",
@@ -672,8 +672,8 @@ class RealServicesRepositoryTest {
         )
 
         repository.getServiceNamesWithColourFlow("123456".toNaptanStopIdentifier()).test {
-            setOf(
-                listOf(
+            assertEquals(
+                setOf(
                     ServiceWithColour(
                         serviceDescriptor = FakeServiceDescriptor(
                             serviceName = "1",
@@ -716,8 +716,8 @@ class RealServicesRepositoryTest {
         )
 
         repository.getServiceNamesWithColourFlow("123456".toNaptanStopIdentifier()).test {
-            setOf(
-                listOf(
+            assertEquals(
+                setOf(
                     ServiceWithColour(
                         serviceDescriptor = FakeServiceDescriptor(
                             serviceName = "1",

@@ -310,7 +310,6 @@ internal fun ServicesChooserDialogContentWithState(
     }
 }
 
-@OptIn(ExperimentalMaterial3Api::class)
 @Composable
 private fun ServicesChooserTopAppBar(
     appBarTitle: String,

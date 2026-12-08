@@ -100,6 +100,7 @@ class JsonStopEventKtTest {
 
     @Test(expected = SerializationException::class)
     fun jsonStopEventThrowsExceptionWhenDepartureTimeIsUnknownType() {
+        @Suppress("RETURN_VALUE_NOT_USED")
         Json.decodeFromString<JsonStopEvent>("""
             { "departuretime": true }
         """.trimIndent())
@@ -107,6 +108,7 @@ class JsonStopEventKtTest {
 
     @Test(expected = SerializationException::class)
     fun jsonStopEventThrowsExceptionWhenStringIsInInvalidFormat() {
+        @Suppress("RETURN_VALUE_NOT_USED")
         Json.decodeFromString<JsonStopEvent>("""
             { "departuretime": "test" }
         """.trimIndent())

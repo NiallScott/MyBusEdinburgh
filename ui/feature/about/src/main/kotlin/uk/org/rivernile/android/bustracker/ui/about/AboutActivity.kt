@@ -145,7 +145,6 @@ private fun AboutScreen(
     )
 }
 
-@OptIn(ExperimentalMaterial3Api::class)
 @Composable
 internal fun AboutScreenWithState(
     state: UiState,
